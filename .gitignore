@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Compiled C/C++ files
+*.o
+*.out
+*.exe
+
+# VS Code
+.vscode/
